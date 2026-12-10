@@ -15,7 +15,7 @@ function testConfig(overrides: Partial<AppConfig> = {}): AppConfig {
     port: 0,
     provider: "gemini",
     geminiApiKey: "test-key",
-    geminiModel: "gemini-2.5-flash",
+    geminiModel: "gemini-3.5-flash-lite",
     geminiThinkingBudget: 0,
     openaiApiKey: "",
     openaiModel: "gpt-4o-mini",

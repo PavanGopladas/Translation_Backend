@@ -57,6 +57,7 @@ export function createTranslationServer(
         sendJson(res, 200, {
           ok: true,
           provider: provider.name,
+          model: config.provider === "gemini" ? config.geminiModel : config.openaiModel,
           configured: provider.isConfigured(),
           ragDomains: ["medical", "software", "business", "custom"],
         });

@@ -9,7 +9,7 @@ Edit `backend/.env` (already created from `.env.example` and ignored by Git):
 - `PORT` (default `8787`)
 - `LLM_PROVIDER` (`gemini` or `openai`, default `gemini`)
 - `GEMINI_API_KEY` (required when `LLM_PROVIDER=gemini`)
-- `GEMINI_MODEL` (default `gemini-2.5-flash`)
+- `GEMINI_MODEL` (default `gemini-3.5-flash-lite`)
 - `GEMINI_THINKING_BUDGET` (default `0` for lowest real-time latency)
 - `OPENAI_API_KEY` (required when `LLM_PROVIDER=openai`)
 - `OPENAI_MODEL` (default `gpt-4o-mini`)

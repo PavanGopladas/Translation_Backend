@@ -22,7 +22,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AppConfig {
     port: parsePositiveInt(env.PORT, 8787),
     provider,
     geminiApiKey: (env.GEMINI_API_KEY ?? "").trim(),
-    geminiModel: (env.GEMINI_MODEL ?? "gemini-2.5-flash").trim(),
+    geminiModel: (env.GEMINI_MODEL ?? "gemini-3.5-flash-lite").trim().replace(/^models\//, ""),
     geminiThinkingBudget: parseNonNegativeInt(env.GEMINI_THINKING_BUDGET, 0),
     openaiApiKey: (env.OPENAI_API_KEY ?? "").trim(),
     openaiModel: (env.OPENAI_MODEL ?? "gpt-4o-mini").trim(),
